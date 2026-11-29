@@ -28,7 +28,7 @@ dependencies {
     testImplementation("org.springframework.boot:spring-boot-starter-test")
 
     jooqGenerator("org.postgresql:postgresql")
-    jooqGenerator("jakarta.xml.bind:jakarta.xml.bind-api:4.0.0")
+    jooqGenerator("jakarta.xml.bind:jakarta.xml.bind-api:4.0.5")
 }
 
 tasks.withType<KotlinCompile> {
